@@ -104,7 +104,3 @@ ann-search/
 - **Pinecone / Weaviate / Qdrant** — vector databases built on HNSW
 - **Redis VSS** — uses HNSW for vector similarity search
 - **PostgreSQL pgvector** — uses IVF-Flat, similar principles
-
-## Motivation
-
-Built while studying Design & Analysis of Algorithms at PES University to understand the infrastructure behind modern AI systems. Embedding search powers RAG pipelines, semantic search, and recommendation engines — implementing it from scratch makes the internals non-abstract.
