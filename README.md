@@ -1,6 +1,6 @@
 # ANN Search Engine
 
-An Approximate Nearest Neighbor (ANN) search engine implemented from scratch in C++, with a benchmarking CLI that compares Brute-Force, K-D Tree, HNSW, and LSH on the same dataset.
+An Approximate Nearest Neighbor (ANN) search engine implemented in C++, with a benchmarking CLI that compares Brute-Force, K-D Tree, HNSW, and LSH on the same dataset.
 
 Vector similarity search is the backbone of modern AI infrastructure — RAG pipelines, semantic search, recommendation systems, and image retrieval all rely on fast ANN. This project implements the core data structures and algorithms used in production systems like FAISS, Pinecone, and Weaviate.
 
